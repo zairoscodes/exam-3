@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "872234216152",
+    "project_id": "assigment10-dabcc",
+    "storage_bucket": "assigment10-dabcc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:872234216152:android:e508154ed0fe996c2605ad",
+        "android_client_info": {
+          "package_name": "edu.charlotte.assignment10"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPUTqjr7J9kTuUi1pLgOTUI-rEwFO3UwM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

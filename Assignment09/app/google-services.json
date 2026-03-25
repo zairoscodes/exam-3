@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "465856413895",
+    "project_id": "assigment09-745b9",
+    "storage_bucket": "assigment09-745b9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:465856413895:android:60e40fad2d9425d1797ee2",
+        "android_client_info": {
+          "package_name": "edu.charlotte.assignment09"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDMCqyGTe1UqmTpydl5TRWUvvy1GdllMO8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
